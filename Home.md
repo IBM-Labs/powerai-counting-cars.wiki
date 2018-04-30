@@ -41,7 +41,7 @@ When the reader has completed this code pattern, they will understand how to:
 
 # Flow
 
-![](link to architecture.png)
+![architecture](https://raw.githubusercontent.com/IBM/powerai-counting-cars/master/doc/source/images/architecture.png)
 
 1. Step 1
 2. Step 2
