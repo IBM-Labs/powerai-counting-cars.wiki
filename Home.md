@@ -24,7 +24,11 @@ By Mark Sturdevant and Michael Hollinger
 
 # Demo
 
-* n/a
+* Example annotated video: https://ibm.ent.box.com/file/290363697690
+
+* Example compressed and converted to gif:
+
+![example as gif](https://raw.githubusercontent.com/IBM/powerai-counting-cars/master/doc/source/images/output-video-as-gif.gif)
 
 # Video
 
