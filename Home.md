@@ -12,7 +12,7 @@ Artificial Intelligence
 
 # Introduction
 
-Built for anyone creating 
+Whether you are counting cars on a road or products on a conveyer belt, there are many use cases for computer vision with video. With video as input, auto-labeling can be used to create a better classifier with less manual effort. This Code Pattern shows you how to create and use a classifier to identify objects in motion and then track the objects and count them as they enter designated regions of interest. 
 
 # Author
 
