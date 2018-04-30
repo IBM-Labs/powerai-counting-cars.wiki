@@ -43,16 +43,24 @@ When the reader has completed this code pattern, they will understand how to:
 
 ![architecture](https://raw.githubusercontent.com/IBM/powerai-counting-cars/master/doc/source/images/architecture.png)
 
-1. Step 1
-2. Step 2
+1. Upload a video using the PowerAI Vision web UI.
+2. Use auto-labeling and train a model.
+3. Deploy the model to create a PowerAI Vision REST API.
+4. Use a Jupyter Notebook to detect, track, and count cars in a video.
 
 # Included components
-
-* [title](link): description
+* [IBM Power Systems](https://www-03.ibm.com/systems/power/): A server built with open technologies and designed for mission-critical applications.
+* [IBM Power AI](https://www.ibm.com/ms-en/marketplace/deep-learning-platform): A software platform that makes deep learning, machine learning, and AI more accessible and better performing.
+* [Jupyter Notebook](http://jupyter.org/): An open source web application that allows you to create and share documents that contain live code, equations, visualizations, and explanatory text.
+* [Nimbix Cloud Computing Platform](https://www.nimbix.net/): An HPC & Cloud Supercomputing platform enabling engineers, scientists & developers, to build, compute, analyze, and scale simulations in the cloud.
+* [PowerAI Vision](): ...todo
 
 # Featured technologies
-
-* [title](link): description
+* [Artificial Intelligence](https://medium.com/ibm-data-science-experience): Artificial intelligence can be applied to disparate solution spaces to deliver disruptive technologies.
+* [Cloud](https://www.ibm.com/developerworks/learn/cloud/): Accessing computer and information technology resources through the Internet.
+* [Data Science](https://medium.com/ibm-data-science-experience/): Systems and scientific methods to analyze structured and unstructured data in order to extract knowledge and insights.
+* [Mobile](https://mobilefirstplatform.ibmcloud.com/): Systems of engagement are increasingly using mobile technology as the platform for delivery.
+* [Python](https://www.python.org/): Python is a programming language that lets you work more quickly and integrate your systems more effectively.
 
 # Blog
 
