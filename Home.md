@@ -71,5 +71,7 @@ When the reader has completed this code pattern, they will understand how to:
 ## Blog Content
 
 # Links
-
-* [title](link): description
+* [Object detection](https://en.wikipedia.org/wiki/Object_detection): Read about object detection on Wikipedia.
+* [Artificial intelligence](https://www.entrepreneur.com/article/283990): Can artificial intelligence identify pictures better than humans?
+* [From the developers](https://developer.ibm.com/linuxonpower/2017/08/30/ibm-powerai-vision-speeds-transfer-learning-greater-accuracy-real-world-example/): IBM PowerAI Vision speeds transfer learning with greater accuracy — a real world example.
+* [Artificial intelligence and machine learning](https://developer.ibm.com/ai/): Build artificial intelligence functions into your app.
