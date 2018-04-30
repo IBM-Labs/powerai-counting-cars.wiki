@@ -8,11 +8,11 @@ Use auto-labeling to create a model from a video, then use the model to annotate
 
 # Offering Type
 
-AI
+Artificial Intelligence
 
 # Introduction
 
-Two sentence introduction
+Built for anyone creating 
 
 # Author
 
@@ -71,6 +71,7 @@ When the reader has completed this code pattern, they will understand how to:
 ## Blog Content
 
 # Links
+* [Computer vision](https://en.wikipedia.org/wiki/Computer_vision): Read about computer vision on Wikipedia.
 * [Object detection](https://en.wikipedia.org/wiki/Object_detection): Read about object detection on Wikipedia.
 * [Artificial intelligence](https://www.entrepreneur.com/article/283990): Can artificial intelligence identify pictures better than humans?
 * [From the developers](https://developer.ibm.com/linuxonpower/2017/08/30/ibm-powerai-vision-speeds-transfer-learning-greater-accuracy-real-world-example/): IBM PowerAI Vision speeds transfer learning with greater accuracy — a real world example.
