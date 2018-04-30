@@ -1,14 +1,14 @@
 # Short Name
 
-Name of the code pattern
+Detect, track, and count cars in a video
 
 # Short Description
 
-Short description of the code pattern
+Use auto-labeling to create a model from a video, then use the model to annotate a video
 
 # Offering Type
 
-Cognitive | Cloud | Emerging Tech
+AI
 
 # Introduction
 
@@ -16,19 +16,19 @@ Two sentence introduction
 
 # Author
 
-By Author A and Author B
+By Mark Sturdevant and Michael Hollinger
 
 # Code
 
-* link to code repo
+* https://github.com/IBM/powerai-counting-cars
 
 # Demo
 
-* link to demo video
+* n/a
 
 # Video
 
-* link to youtube video
+* todo
 
 # Overview
 
