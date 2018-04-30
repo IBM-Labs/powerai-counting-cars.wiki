@@ -29,7 +29,6 @@ By Mark Sturdevant and Michael Hollinger
 # Video
 
 * todo
-* ![test-gif](https://ibm.box.com/shared/static/zrvtsnl1cmgggkrvw4wlbasdxbj28cte.gif) 
 
 # Overview
 
