@@ -36,13 +36,18 @@ By Mark Sturdevant and Michael Hollinger
 
 # Overview
 
-Two to three sentences about what the code pattern does and uses.
+In this Code Pattern, we will create a video car counter using PowerAI Vision Video Data Platform, OpenCV and a Jupyter Notebook. We'll use a little manual labeling and a lot of auto-labeling to train an object classifier to recognize cars on a highway. We'll load another car video into a Jupyter Notebook where we'll process the individual frames and annotate the video.
 
-When the reader has completed this code pattern, they will understand how to:
+We'll use our deployed model for inference to detect cars on a sample of the frames at a regular interval. We'll use OpenCV to track the cars from frame to frame in between inference. In addition to counting the cars as they are detected, we'll also count them as they cross a "finish line" for each lane and show cars per second.
 
-* goal 1
-* goal 2
+When the reader has completed this Code Pattern, they will understand how to:
 
+* Use auto-labeling to create an object detection classifier from a video
+* Process frames of a video using a Jupyter Notebook, OpenCV, and PowerAI Vision
+* Detect objects in video frames with PowerAI Vision
+* Track objects from frame to frame with OpenCV
+* Count objects in motion as they enter a region of interest
+* Annotate a video with bounding boxes, labels and statistics
 # Flow
 
 ![architecture](https://raw.githubusercontent.com/IBM/powerai-counting-cars/master/doc/source/images/architecture.png)
