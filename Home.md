@@ -32,7 +32,7 @@ By Mark Sturdevant and Michael Hollinger
 
 # Video
 
-* todo
+* will be done after publishing
 
 # Overview
 
