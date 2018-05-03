@@ -73,11 +73,7 @@ When the reader has completed this Code Pattern, they will understand how to:
 
 # Blog
 
-## Blog Title
-
-## Blog Author
-
-## Blog Content
+* developer.ibm.com/code/?p=36454&preview=1&_ppp=120d5cfa04
 
 # Links
 * [Computer vision](https://en.wikipedia.org/wiki/Computer_vision): Read about computer vision on Wikipedia.
