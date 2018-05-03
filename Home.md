@@ -55,7 +55,7 @@ When the reader has completed this Code Pattern, they will understand how to:
 
 1. Upload a video using the PowerAI Vision web UI.
 2. Use auto-labeling and train a model.
-3. Deploy the model to create a PowerAI Vision REST API.
+3. Deploy the model to create a PowerAI Vision inference API.
 4. Use a Jupyter Notebook to detect, track, and count cars in a video.
 
 # Included components
