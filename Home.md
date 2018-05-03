@@ -24,7 +24,7 @@ By Mark Sturdevant and Michael Hollinger
 
 # Demo
 
-* Example annotated video: https://ibm.ent.box.com/file/290363697690
+* Example annotated video: https://ibm.box.com/s/lr58zgsy712164qcs71n17sr08s4ckcn
 
 * Example compressed and converted to gif:
 
@@ -48,6 +48,7 @@ When the reader has completed this Code Pattern, they will understand how to:
 * Track objects from frame to frame with OpenCV
 * Count objects in motion as they enter a region of interest
 * Annotate a video with bounding boxes, labels and statistics
+
 # Flow
 
 ![architecture](https://raw.githubusercontent.com/IBM/powerai-counting-cars/master/doc/source/images/architecture.png)
@@ -73,7 +74,7 @@ When the reader has completed this Code Pattern, they will understand how to:
 
 # Blog
 
-* developer.ibm.com/code/?p=36454&preview=1&_ppp=120d5cfa04
+* https://developer.ibm.com/code/?p=36454&preview=1&_ppp=120d5cfa04
 
 # Links
 * [Computer vision](https://en.wikipedia.org/wiki/Computer_vision): Read about computer vision on Wikipedia.
